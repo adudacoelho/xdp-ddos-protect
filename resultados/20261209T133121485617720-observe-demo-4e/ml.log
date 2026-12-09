@@ -1,0 +1,4 @@
+[OK] Modelo carregado: /workspace/modelos/ddos_model.ubj
+[OK] Escutando em /tmp/ml_engine.sock
+[normal] src_ip=192.168.157.30 pkts/s=253876.8
+[normal] src_ip=192.168.157.30 pkts/s=337646.6

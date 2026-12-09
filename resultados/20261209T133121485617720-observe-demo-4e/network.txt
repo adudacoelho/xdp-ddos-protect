@@ -1,0 +1,99 @@
+Linux 7.0.0-30-generic (target) 	12/09/26 	_x86_64_	(32 CPU)
+
+13:31:24        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:25           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:25         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:25        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:26           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:26         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:26        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:27           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:27         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:27        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:28           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:28         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:28        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:29           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:29         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:29        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:30           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:30         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:30        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:31           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:31         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:31        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:32           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:32         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:32        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:33           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:33         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:33        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:34           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:34         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:34        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:35           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:35         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:35        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:36           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:36         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:36        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:37           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:37         lab0      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+
+13:31:37        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:38           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:38         lab0 275288.00  64906.00 401179.63   4183.39      0.00      0.00      0.00     32.86
+
+13:31:38        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:39           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:39         lab0 248339.00  61160.00 361922.96   3941.95      0.00      0.00      0.00     29.65
+
+13:31:39        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:40           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:40         lab0 248248.00  61161.00 361790.34   3942.02      0.00      0.00      0.00     29.64
+
+13:31:40        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:41           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:41         lab0 248339.00  60983.00 361922.96   3930.54      0.00      0.00      0.00     29.65
+
+13:31:41        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:42           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:42         lab0 248839.00  60627.00 362651.99   3907.60      0.00      0.00      0.00     29.71
+
+13:31:42        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:43           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:43         lab0 294204.00  68709.00 428764.02   4428.49      0.00      0.00      0.00     35.12
+
+13:31:43        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:44           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:44         lab0 348212.00  84481.00 507475.01   5445.06      0.00      0.00      0.00     41.57
+
+13:31:44        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:45           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:45         lab0 353535.00  84343.00 515232.95   5436.17      0.00      0.00      0.00     42.21
+
+13:31:45        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:46           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:46         lab0 348848.00  82772.00 508402.57   5334.91      0.00      0.00      0.00     41.65
+
+13:31:46        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+13:31:47           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+13:31:47         lab0 343343.00  82820.00 500379.39   5338.01      0.00      0.00      0.00     40.99
+
+
+
+Average:        IFACE   rxpck/s   txpck/s    rxkB/s    txkB/s   rxcmp/s   txcmp/s  rxmcst/s   %ifutil
+Average:           lo      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
+Average:         lab0 128573.70  30954.87 187379.21   1995.14      0.00      0.00      0.00     15.35

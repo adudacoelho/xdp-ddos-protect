@@ -1,0 +1,35 @@
+Monitoramento iniciado na interface lab0 (ifindex 37).
+Aguardando ml_daemon.py em /tmp/ml_engine.sock...
+
+====================================================
+Janela fechada — src: 192.168.157.30
+Flow Packets/s   : 253876.80
+Flow Bytes/s     : 382424338.00
+Packet Len Mean  : 1506.34 bytes
+Min Packet Len   : 66 bytes
+TCP Flags        : SYN:2 ACK:1269382 RST:0 URG:0 CWR:0
+[Normal]
+====================================================
+
+====================================================
+Janela fechada — src: 192.168.157.30
+Flow Packets/s   : 337646.60
+Flow Bytes/s     : 508614514.00
+Packet Len Mean  : 1506.35 bytes
+Min Packet Len   : 66 bytes
+TCP Flags        : SYN:0 ACK:1688233 RST:0 URG:0 CWR:0
+[Normal]
+====================================================
+
+====================================================
+Janela fechada — src: 192.168.157.30
+Flow Packets/s   : 341244.78
+Flow Bytes/s     : 514035040.10
+Packet Len Mean  : 1506.35 bytes
+Min Packet Len   : 66 bytes
+TCP Flags        : SYN:0 ACK:302349 RST:0 URG:0 CWR:0
+[Normal]
+====================================================
+
+
+Monitoramento encerrado.
