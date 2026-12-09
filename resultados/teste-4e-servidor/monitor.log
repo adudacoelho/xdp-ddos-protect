@@ -1,0 +1,27 @@
+Monitoramento iniciado na interface lab0 (ifindex 25).
+Aguardando ml_daemon.py em /tmp/ml_engine.sock...
+
+====================================================
+Janela fechada — src: 192.168.157.10
+Flow Packets/s   : 209217.40
+Flow Bytes/s     : 12553044.00
+Packet Len Mean  : 60.00 bytes
+Min Packet Len   : 60 bytes
+TCP Flags        : SYN:0 ACK:0 RST:0 URG:0 CWR:0
+[ATAQUE DETECTADO] Bloqueando IP...
+[DEBUG] update_blacklist chamado, blacklist_map_fd=4
+[BLOQUEADO] IP adicionado à blacklist: 192.168.157.10
+====================================================
+
+====================================================
+Janela fechada — src: 192.168.157.10
+Flow Packets/s   : 7138.57
+Flow Bytes/s     : 428314.15
+Packet Len Mean  : 60.00 bytes
+Min Packet Len   : 60 bytes
+TCP Flags        : SYN:0 ACK:0 RST:0 URG:0 CWR:0
+[Normal]
+====================================================
+
+
+Monitoramento encerrado.
